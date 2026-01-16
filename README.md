@@ -1,3 +1,30 @@
+
+Book Haven is a high-performance web application built with Next.js 14 and MongoDB. It allows users to browse a diverse collection of books, manage inventory, and register accounts through a seamless and secure interface.
+
+Setup & Installation
+Clone & Install: Clone the repository and run npm install to get all dependencies.
+
+Environment: Create a .env.local file and add your MONGODB_URI.
+
+Run: Execute npm run dev to start the project on localhost:3000.
+
+
+Navigation: Managed via the Navbar component using next/link for fast, client-side transitions.
+
+Redirection: After successful login, users are automatically redirected from /login to / using router.push("/").
+
+Naming Convention: Used kebab-case for URLs (e.g., /add-book) to ensure SEO friendliness and browser compatibility.
+
+Dynamic Routing: Used [id] folders to handle individual book pages based on MongoDB _id.
+
+
+The site is designed to be a lightweight but powerful platform for book enthusiasts to manage and explore digital libraries efficiently.
+
+Book Haven is a modern full-stack web application built with Next.js 14 and MongoDB, designed to provide a seamless experience for book enthusiasts. The platform features a secure authentication system that manages user sessions via cookies and performs automatic redirection upon login. It includes a dynamic inventory management system where users can easily list new books through a professional, responsive form.
+
+
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
 ## Getting Started
